@@ -1,6 +1,6 @@
 # Blogging API
 
-A REST API for a blogging platform built with **Express**, **TypeScript**, **MongoDB (Mongoose)**, and **Cloudinary**. This document explains the full architecture and the reasoning behind every significant technical decision in the codebase.
+A Production grade REST API for a blogging platform built with **Express**, **TypeScript**, **MongoDB (Mongoose)**, and **Cloudinary**. This document explains the full architecture and the reasoning behind every significant technical decision in the codebase.
 
 ---
 
